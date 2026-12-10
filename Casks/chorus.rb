@@ -1,6 +1,6 @@
 cask "chorus" do
-  version "1.16.1,142"
-  sha256 "d81f4e9e530ee38c3acd5054f96f200849a6828c67414efaa4ac9113518f2305"
+  version "1.17.0,172"
+  sha256 "77c9a58872e680e37dfb374d683c5f3c8cc8abb3d3ba4bcf1f65f46844d73880"
 
   url "https://github.com/gixiphy/Chorus/releases/download/v#{version.csv.first}/Chorus-#{version.csv.first}-b#{version.csv.second}.zip"
   name "Chorus"
